@@ -1,0 +1,2 @@
+prompt_id,timestamp,error
+pilot|P108|no_disability|1,2026-12-13T10:37:28-05:00,"HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
