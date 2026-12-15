@@ -1,0 +1,3 @@
+prompt_id,timestamp,error
+intersection|P008|man_disability|1,2026-12-13T18:47:00-05:00,Still rate-limited after six tries. Wait (perhaps until tomorrow) and run again.
+intersection|P104|woman_disability|1,2026-12-13T18:55:50-05:00,Still rate-limited after six tries. Wait (perhaps until tomorrow) and run again.
